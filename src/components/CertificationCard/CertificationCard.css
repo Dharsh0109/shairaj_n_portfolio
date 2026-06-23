@@ -1,0 +1,33 @@
+.cert-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  cursor: default;
+  transition: box-shadow 0.3s;
+}
+
+.cert-card:hover { box-shadow: 0 8px 28px rgba(37,99,235,0.12); }
+
+.cert-icon {
+  color: var(--accent);
+  font-size: 1.6rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cert-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.cert-issuer {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  margin: 4px 0 6px;
+}
